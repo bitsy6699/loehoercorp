@@ -1,0 +1,74 @@
+[
+  {
+    "id": "web-dev",
+    "title": "Web Development",
+    "tagline": "Dari landing page sampai web app kompleks",
+    "description": "Kami bangun website modern dengan performa tinggi, responsive, dan SEO-friendly. Mulai dari company profile, landing page, sampai web aplikasi skala besar.",
+    "icon": "web-dev",
+    "features": ["Company Profile", "Landing Page", "Web Application", "E-commerce", "CMS Development"],
+    "color": "primary"
+  },
+  {
+    "id": "ui-ux",
+    "title": "UI/UX Design",
+    "tagline": "Desain yang indah dan fungsional",
+    "description": "Kami bantu wujudkan produk digitalmu dengan desain yang engaging, user-friendly, dan dioptimasi untuk konversi.",
+    "icon": "design",
+    "features": ["Website Design", "Mobile App Design", "Prototyping", "Design System", "User Research"],
+    "color": "secondary"
+  },
+  {
+    "id": "mobile-dev",
+    "title": "Mobile App Development",
+    "tagline": "Aplikasi iOS & Android yang powerful",
+    "description": "Kembangkan aplikasi mobile dengan teknologi terbaru. Native atau cross-platform, kami siap bantu dari konsep hingga rilis ke App Store.",
+    "icon": "mobile",
+    "features": ["iOS Development", "Android Development", "React Native", "Flutter", "App Maintenance"],
+    "color": "accent"
+  },
+  {
+    "id": "data-science",
+    "title": "Data Science & AI",
+    "tagline": "Ubah data jadi keputusan bisnis",
+    "description": "Manfaatkan kekuatan data dan AI untuk bisnismu. Dari analisis data, machine learning, sampai implementasi chatbot dan AI automation.",
+    "icon": "data-science",
+    "features": ["Data Analysis", "Machine Learning", "Chatbot AI", "Data Visualization", "Predictive Analytics"],
+    "color": "primary"
+  },
+  {
+    "id": "graphic-design",
+    "title": "Graphic Design",
+    "tagline": "Branding yang bikin kamu diingat",
+    "description": "Dari logo sampai social media kit. Kami bantu bisnismu punya identitas visual yang kuat dan konsisten di semua platform.",
+    "icon": "graphic-design",
+    "features": ["Logo Design", "Brand Identity", "Social Media Design", "Packaging Design", "Print Design"],
+    "color": "warning"
+  },
+  {
+    "id": "seo",
+    "title": "SEO & Performance",
+    "tagline": "Bikin websitemu gampang ditemukan",
+    "description": "Optimasi website biar muncul di halaman pertama Google. Kami urus dari technical SEO, on-page, sampai content strategy.",
+    "icon": "seo",
+    "features": ["Technical SEO", "On-Page SEO", "Performance Optimization", "Content Strategy", "Analytics Setup"],
+    "color": "secondary"
+  },
+  {
+    "id": "api-automation",
+    "title": "API & Automation",
+    "tagline": "Otomatisasi kerjaan repetitifmu",
+    "description": "Integrasi API, bikin bot, workflow automation, dan tools kustom untuk streamline operasional bisnismu.",
+    "icon": "api",
+    "features": ["API Development", "Webhook Integration", "Bot Development", "Workflow Automation", "Custom Tools"],
+    "color": "accent"
+  },
+  {
+    "id": "hire-expert",
+    "title": "Hire Expert",
+    "tagline": "Sewa ahli untuk proyekmu",
+    "description": "Butuh developer atau designer untuk jangka panjang? Kami siapkan talent terbaik yang cocok dengan tim dan kultur perusahaanmu.",
+    "icon": "hire",
+    "features": ["Contract Based", "Full-time Placement", "Team Augmentation", "Technical Assessment", "Managed Service"],
+    "color": "primary"
+  }
+]

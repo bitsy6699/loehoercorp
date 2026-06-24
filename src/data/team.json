@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Alex Pratama",
+    "role": "Founder & Fullstack Developer",
+    "bio": "10+ tahun pengalaman di web development. Spesialisasi di React, Node.js, dan arsitektur cloud.",
+    "avatar": "",
+    "skills": ["React", "Node.js", "AWS", "PostgreSQL"]
+  },
+  {
+    "id": 2,
+    "name": "Sarah Wijaya",
+    "role": "UI/UX Designer",
+    "bio": "Desainer produk dengan passion di interaction design dan design system. Mantan designer di unicorn Indonesia.",
+    "avatar": "",
+    "skills": ["Figma", "Design System", "Prototyping", "User Research"]
+  },
+  {
+    "id": 3,
+    "name": "Dimas Kurniawan",
+    "role": "Data Scientist",
+    "bio": "Master di bidang data science. Berpengalaman di NLP, computer vision, dan predictive modeling.",
+    "avatar": "",
+    "skills": ["Python", "ML", "Deep Learning", "SQL"]
+  },
+  {
+    "id": 4,
+    "name": "Rina Setiawan",
+    "role": "Mobile Developer",
+    "bio": "Developer mobile dengan portofolio 15+ aplikasi di Play Store dan App Store. Expert di Flutter dan React Native.",
+    "avatar": "",
+    "skills": ["Flutter", "React Native", "Kotlin", "Swift"]
+  }
+]

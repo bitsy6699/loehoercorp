@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "E-Commerce Platform",
+    "category": "Web Development",
+    "client": "TokoMakmur",
+    "description": "Platform e-commerce full-feature dengan sistem payment, tracking, dan dashboard admin.",
+    "image": "/images/portfolio-1.jpg",
+    "tags": ["Next.js", "Tailwind", "Stripe", "PostgreSQL"]
+  },
+  {
+    "id": 2,
+    "title": "Health App Design",
+    "category": "UI/UX Design",
+    "client": "SehatIn",
+    "description": "Aplikasi kesehatan dengan fokus pada user experience dan aksesibilitas untuk semua kalangan.",
+    "image": "/images/portfolio-2.jpg",
+    "tags": ["Figma", "Design System", "Prototype"]
+  },
+  {
+    "id": 3,
+    "title": "Ride Hailing App",
+    "category": "Mobile Development",
+    "client": "OjekDesa",
+    "description": "Aplikasi ojek online untuk daerah rural dengan fitur offline-first dan GPS tracking.",
+    "image": "/images/portfolio-3.jpg",
+    "tags": ["Flutter", "Firebase", "Google Maps"]
+  },
+  {
+    "id": 4,
+    "title": "Predictive Analytics Dashboard",
+    "category": "Data Science",
+    "client": "FinCorp",
+    "description": "Dashboard prediktif untuk analisis pasar saham menggunakan machine learning.",
+    "image": "/images/portfolio-4.jpg",
+    "tags": ["Python", "TensorFlow", "React", "D3.js"]
+  },
+  {
+    "id": 5,
+    "title": "F&B Brand Identity",
+    "category": "Graphic Design",
+    "client": "KopiNusantara",
+    "description": "Brand identity lengkap dari logo, packaging, sampai signage untuk coffee shop.",
+    "image": "/images/portfolio-5.jpg",
+    "tags": ["Branding", "Packaging", "Illustration"]
+  },
+  {
+    "id": 6,
+    "title": "SEO Overhaul Portal Berita",
+    "category": "SEO & Performance",
+    "client": "BeritaKita",
+    "description": "Optimasi SEO untuk portal berita dengan traffic meningkat 300% dalam 3 bulan.",
+    "image": "/images/portfolio-6.jpg",
+    "tags": ["SEO", "Lighthouse", "Core Web Vitals"]
+  }
+]

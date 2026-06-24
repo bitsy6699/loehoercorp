@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Budi Hartono",
+    "role": "React Developer",
+    "experience": "5 tahun",
+    "rate": "Rp 150k - 250k / jam",
+    "skills": ["React", "TypeScript", "Next.js", "GraphQL"],
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Dewi Lestari",
+    "role": "UI/UX Designer",
+    "experience": "4 tahun",
+    "rate": "Rp 120k - 200k / jam",
+    "skills": ["Figma", "User Research", "Prototyping", "Design System"],
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Rizky Adi",
+    "role": "Data Engineer",
+    "experience": "6 tahun",
+    "rate": "Rp 200k - 350k / jam",
+    "skills": ["Python", "Apache Spark", "Airflow", "SQL"],
+    "available": false
+  },
+  {
+    "id": 4,
+    "name": "Maya Anggraini",
+    "role": "Flutter Developer",
+    "experience": "3 tahun",
+    "rate": "Rp 130k - 220k / jam",
+    "skills": ["Flutter", "Dart", "Firebase", "REST API"],
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Adi Saputra",
+    "role": "DevOps Engineer",
+    "experience": "7 tahun",
+    "rate": "Rp 250k - 400k / jam",
+    "skills": ["Docker", "Kubernetes", "AWS", "CI/CD"],
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "Sari Indah",
+    "role": "Graphic Designer",
+    "experience": "4 tahun",
+    "rate": "Rp 100k - 180k / jam",
+    "skills": ["Photoshop", "Illustrator", "Branding", "Typography"],
+    "available": true
+  }
+]
